@@ -1,0 +1,28 @@
+2026-12-13 20:50:19,621 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 20:51:34,723 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 20:54:09,035 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 20:59:02,297 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 21:06:11,865 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 22:03:07,899 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 22:06:03,900 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 22:13:31,873 - feature_engnieering - ERROR - Failed to complete the feature engineering process: load_data() takes 1 positional argument but 3 were given
+2026-12-13 22:13:56,828 - feature_engnieering - ERROR - Failed to complete the feature engineering process: module 'pandas' has no attribute 'error'
+2026-12-13 22:27:48,896 - feature_engnieering - ERROR - Failed to complete the feature engineering process: module 'pandas' has no attribute 'error'
+2026-12-13 22:28:30,715 - feature_engnieering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: './data/intreim/train_processed.csv'
+2026-12-13 22:29:14,237 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-13 22:29:14,237 - feature_engnieering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: './data/interim/test_processsed.csv'
+2026-12-13 22:59:18,868 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-13 22:59:18,868 - feature_engnieering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: './data/interim/test_processsed.csv'
+2026-12-13 23:00:52,196 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-13 23:00:52,230 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-13 23:00:52,263 - feature_engnieering - ERROR - Error during Bag of words transformation: local variable 'e' referenced before assignment
+2026-12-13 23:00:52,263 - feature_engnieering - ERROR - Failed to complete the feature engineering process: local variable 'e' referenced before assignment
+2026-12-13 23:03:16,394 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-13 23:03:16,394 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-13 23:03:16,426 - feature_engnieering - ERROR - Error during Bag of words transformation: local variable 'e' referenced before assignment
+2026-12-13 23:03:16,426 - feature_engnieering - ERROR - Failed to complete the feature engineering process: local variable 'e' referenced before assignment
+2026-12-13 23:05:33,007 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-13 23:05:33,014 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-13 23:05:33,044 - feature_engnieering - DEBUG - Bags of words applied and data transformed
+2026-12-13 23:05:33,159 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-12-13 23:05:33,161 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
