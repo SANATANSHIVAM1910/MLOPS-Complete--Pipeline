@@ -45,15 +45,15 @@ def apply_tfidf(train_data: pd.DataFrame, test_data:pd.DataFrame, max_features: 
         vectorizer = TfidfVectorizer(max_features=max_features)
 
         x_train = train_data['text'].values
-        y_train = train_data['text'].values
+        y_train = train_data['target'].values
         x_test = test_data['text'].values
-        y_test = test_data['text'].values
+        y_test = test_data['target'].values
 
         x_train_bow = vectorizer.fit_transform(x_train)
-        x_test_bow = vectorizer.fit_transform(x_test)
+        x_test_bow = vectorizer.transform(x_test)
 
         train_df = pd.DataFrame(x_train_bow.toarray())
-        train_df = vectorizer.transform(x_test)
+        test_df = pd.DataFrame(x_test_bow.toarray())
 
         train_df = pd.DataFrame(x_train_bow.toarray())
         train_df['label'] = y_train
@@ -89,7 +89,7 @@ def main():
         train_df, test_df = apply_tfidf(train_data, test_data, max_features)
 
         save_data(train_df, os.path.join("./data", 'processed', 'train_tfidf.csv'))
-        save_data(test_data, os.path.join('./data', 'processed', 'test_tfidf.csv'))
+        save_data(test_df, os.path.join('./data', 'processed', 'test_tfidf.csv'))
     except Exception as e:
         logger.error('Failed to complete the feature engineering process: %s', e)
         print(f"Error: {e}")

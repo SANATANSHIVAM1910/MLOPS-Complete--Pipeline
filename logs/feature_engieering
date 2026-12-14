@@ -26,3 +26,8 @@
 2026-12-13 23:05:33,044 - feature_engnieering - DEBUG - Bags of words applied and data transformed
 2026-12-13 23:05:33,159 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
 2026-12-13 23:05:33,161 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
+2026-12-14 14:39:12,192 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-14 14:39:12,204 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-14 14:39:12,213 - feature_engnieering - DEBUG - Bags of words applied and data transformed
+2026-12-14 14:39:12,299 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-12-14 14:39:12,319 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
