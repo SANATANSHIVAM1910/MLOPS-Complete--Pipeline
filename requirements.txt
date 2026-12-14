@@ -3,5 +3,5 @@ pandas
 scikit-learn
 logging
 DVC
+dvclive
 nltk
-string

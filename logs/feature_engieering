@@ -55,3 +55,9 @@
 2026-12-14 21:00:06,107 - feature_engnieering - DEBUG - Bags of words applied and data transformed
 2026-12-14 21:00:06,204 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
 2026-12-14 21:00:06,223 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
+2026-12-14 21:43:38,047 - feature_engnieering - DEBUG - Parameters retrieved from params.yaml
+2026-12-14 21:43:38,052 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-14 21:43:38,055 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-14 21:43:38,095 - feature_engnieering - DEBUG - Bags of words applied and data transformed
+2026-12-14 21:43:38,165 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-12-14 21:43:38,204 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
