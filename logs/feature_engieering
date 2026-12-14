@@ -41,3 +41,17 @@
 2026-12-14 17:18:44,040 - feature_engnieering - DEBUG - Bags of words applied and data transformed
 2026-12-14 17:18:44,161 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
 2026-12-14 17:18:44,194 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
+2026-12-14 20:23:20,439 - feature_engnieering - ERROR - File not found: param.yaml
+2026-12-14 20:23:20,439 - feature_engnieering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: 'param.yaml'
+2026-12-14 20:24:59,361 - feature_engnieering - DEBUG - Parameters retrieved from params.yaml
+2026-12-14 20:24:59,361 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-14 20:24:59,374 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-14 20:24:59,402 - feature_engnieering - DEBUG - Bags of words applied and data transformed
+2026-12-14 20:24:59,473 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-12-14 20:24:59,491 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
+2026-12-14 21:00:06,039 - feature_engnieering - DEBUG - Parameters retrieved from params.yaml
+2026-12-14 21:00:06,054 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-14 21:00:06,061 - feature_engnieering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-14 21:00:06,107 - feature_engnieering - DEBUG - Bags of words applied and data transformed
+2026-12-14 21:00:06,204 - feature_engnieering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-12-14 21:00:06,223 - feature_engnieering - DEBUG - Data saved to ./data\processed\test_tfidf.csv

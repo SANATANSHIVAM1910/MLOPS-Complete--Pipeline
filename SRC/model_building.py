@@ -49,6 +49,19 @@ def load_data(file_path: str) ->pd.DataFrame:
     except Exception as e:
         logger.error('Unexpected error while loading the data: %s', e)
         raise
+def load_model(file_path: str):
+    """Load the trained model from a file."""
+    try:
+        with open(file_path, 'rb') as file:
+            model = pickle.load(file)
+        logger.debug('Model loaded from %s', file_path)
+        return model
+    except FileNotFoundError:
+        logger.error('File not found: %s', file_path)
+        raise
+    except Exception as e:
+        logger.error('Unexpected error occurred while loading the model: %s', e)
+        raise
 
 def train_model(X_train: np.ndarray, Y_train: np.ndarray, params: dict) -> RandomForestClassifier:
     """
@@ -78,6 +91,21 @@ def train_model(X_train: np.ndarray, Y_train: np.ndarray, params: dict) -> Rando
         logger.error('Error during model training: %s', e)
         raise
 
+def load_params(params_path: str) ->dict:
+    """Load parameters from a YAML file."""
+
+    try:
+        with open(params_path, 'r') as file:
+            params = yaml.safe_load(file)
+        logger.debug('Parameters retrieved from %s', params_path)
+        return params
+    except FileNotFoundError:
+        logger.error('File not found: %s', params_path)
+        raise
+    except yaml.YAMLError as e:
+        logger.error('YAML error: %s', e)
+        raise
+
 def save_model(model, file_path: str) ->None:
     """
     Save the trained model to a file.
@@ -98,7 +126,8 @@ def save_model(model, file_path: str) ->None:
 
 def main():
         try:
-            params = {'n_estimators': 25, 'random_state': 2}
+            params = load_params('params.yaml')['model_building']
+            
             train_data = load_data('./data/processed/train_tfidf.csv')
             X_train = train_data.iloc[:, :-1].values
             Y_train = train_data.iloc[:, -1].values
