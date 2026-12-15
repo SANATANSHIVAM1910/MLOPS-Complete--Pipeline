@@ -5,3 +5,5 @@ logging
 DVC
 dvclive
 nltk
+dvc[s3]
+awscli
